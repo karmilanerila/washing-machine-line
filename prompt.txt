@@ -1,0 +1,5 @@
+Build an entry for the make.fun bounty "The Funniest Thing Your Washing Machine Would Say" (slug u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3).
+
+Write a program (main.py, python3.13) that writes ONE short first-person line from a washing machine to /output/entry.txt (1-280 UTF-8 characters). Pick ONE angle: dramatic about the spin cycle. The line must sound like only a washing machine could say it, land its laugh fast, and avoid the cliche "I ate your sock" angle.
+
+Repo contains only main.py + README.md + LICENSE (MIT).
